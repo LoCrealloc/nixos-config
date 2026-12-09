@@ -27,6 +27,7 @@
       gopls
       vue-language-server
       typescript-language-server
+      tailwindcss-language-server
 
       prettierd
       isort
@@ -145,6 +146,8 @@
 
           vim.lsp.enable("gopls")
 
+          vim.lsp.enable("tailwindcss")
+
           local ts_ls_config = {
             init_options = {
               plugins = {
@@ -152,7 +155,6 @@
                   name = '@vue/typescript-plugin',
                   location = '${pkgs.vue-language-server}/lib/language-tools/packages/language-server',
                   languages = { 'vue' },
-                  -- configNamespace = 'typescript',
                 },
               },
             },
