@@ -50,6 +50,7 @@
       ".unison"
       ".bitmonero"
       ".local/share/direnv/allow"
+      ".config/cachix"
     ];
     files = [
     ];
