@@ -27,9 +27,12 @@ let
         "nvidia-kernel-modules"
         "xow_dongle-firmware"
         "xone-dongle-firmware"
-        "coq.artifacts"
-        "coq.thirdparty"
+        "firefox-esr-140-bin-unwrapped"
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
       ];
+    config.permittedInsecurePackages = [
+      "firefox-esr-140-bin-unwrapped-140.17.0esr"
+    ];
   };
 
   pkgs-stable = import nixpkgs-stable {
