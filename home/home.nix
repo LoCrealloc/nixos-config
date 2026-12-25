@@ -64,7 +64,6 @@
     pkgs-stable.cava
     glava
     vlc
-    sonixd
     spotify
     helvum
 
@@ -105,7 +104,7 @@
     ffmpeg
     #blender
     imagemagick
-    #scribus
+    scribus
     #inkscape
     audacity
     #kdePackages.kdenlive
@@ -144,6 +143,7 @@
     # uni
     obsidian
     anki
+    zotero
 
     # fonts
     google-fonts
